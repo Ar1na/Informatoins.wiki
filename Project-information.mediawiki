@@ -1,0 +1,3 @@
+Welcome to the project information!
+
+This project is a program to work with data from the last session of students.
