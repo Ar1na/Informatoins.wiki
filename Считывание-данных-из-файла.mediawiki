@@ -1,5 +1,7 @@
 Функция считывания данных из файла fnreadfile принимает на вход два аргумента: массив структур massiv и количество элементов массива n.
 
+
+
 int fnreadfile(Students* massiv, int n) 
 {
     FILE* new_file;
